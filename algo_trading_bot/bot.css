@@ -1,0 +1,31 @@
+body{
+    font-family: arial, sans-serif;
+    background-color: powderblue;
+
+}
+h2{
+    text-align: center;
+
+}
+.container{
+    max-width: 500px;
+   margin: auto;
+   background: white;
+   padding: 5px;
+
+
+}
+button{
+    padding: 10px;
+    width: 100%;
+}
+.output{
+    background: turquoise;
+    border-left: 4px solid black;
+    border-right: 4px solid black;
+    padding: 8px;
+    margin: 5px;
+    font-size: 15px;
+    
+    
+}
